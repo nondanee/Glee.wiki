@@ -2,6 +2,7 @@
 
 - 网易云音乐Android版逆向分析  
 > http://blog.zhighest.com/2016/07/31/cloudmusic-reverse/ //这篇看不见了
+> https://web.archive.org/web/20180816032841/http://zhighest.com/2016/07/31/cloudmusic-reverse/ // web archive 里图丢了
 
 - 网易云音乐PC客户端加密API逆向解析  
 > http://www.freebuf.com/articles/web/164636.html  
