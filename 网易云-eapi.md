@@ -17,9 +17,6 @@
 - Android逆向——网易云音乐排行榜api(下)  
 > https://juejin.im/post/5b1b6e4b6fb9a01e87569e96 // 这篇是后来出的
 
-- https://github.com/picone/CloudMusicLogger
-- https://github.com/picone/CloudMusicUploader
-
 ## 后记
 
 ~~看了文章就会有感觉~~ 最后一篇文章已经明示了
@@ -31,3 +28,5 @@
 港真 2016 年就有人写文章，~~到 8102 年还没公开出来，那还是继续守护这个秘密比较好~~
 
 https://github.com/metowolf/NeteaseCloudMusicApi/wiki/网易云音乐API分析---eapi/2ab544a18808456d755361530c52054f03658d17
+- https://github.com/picone/CloudMusicLogger
+- https://github.com/picone/CloudMusicUploader
